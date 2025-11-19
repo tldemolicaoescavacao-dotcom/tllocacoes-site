@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TL Locações – Equipamentos de Construção</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">TL LOCAÇÕES</div>
+        <nav id="menu">
+            <a href="#home">Home</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#equipamentos">Equipamentos</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#contato">Contato</a>
+            <a href="#orcamento" class="btn-menu">Orçamento</a>
+        </nav>
+        <div class="mobile-btn" onclick="toggleMenu()">☰</div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Locação de Equipamentos de Construção</h1>
+            <p>Retroescavadeira, betoneira, martelete, compactador e muito mais.  
+               Equipamentos modernos e revisados para sua obra.</p>
+            <a href="#orcamento" class="btn">Solicitar Orçamento</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="section">
+        <h2>Sobre Nós</h2>
+        <p>
+            A <strong>TL Locações</strong> é especializada na locação de equipamentos para construção civil,
+            oferecendo máquinas potentes, revisadas e prontas para uso.
+        </p>
+    </section>
+
+    <section id="equipamentos" class="section bg-light">
+        <h2>Equipamentos Disponíveis</h2>
+        <div class="grid">
+            <div class="card"><h3>Retroescavadeira</h3><p>Escavação e movimentação de terra.</p></div>
+            <div class="card"><h3>Betoneira</h3><p>Concreto rápido e eficiente.</p></div>
+            <div class="card"><h3>Compactador</h3><p>Compactação de solos.</p></div>
+            <div class="card"><h3>Martelete</h3><p>Demolição e perfuração.</p></div>
+            <div class="card"><h3>Outros</h3><p>Andaimes, vibradores e mais.</p></div>
+        </div>
+    </section>
+
+    <section id="servicos" class="section">
+        <h2>Nossos Serviços</h2>
+        <ul class="serv-list">
+            <li>Locação de equipamentos</li>
+            <li>Entrega rápida</li>
+            <li>Manutenção inclusa</li>
+            <li>Suporte técnico</li>
+        </ul>
+    </section>
+
+    <section id="contato" class="section bg-light">
+        <h2>Contato</h2>
+        <p><strong>Telefone:</strong> (XX) XXXX-XXXX</p>
+        <p><strong>WhatsApp:</strong> (XX) XXXXX-XXXX</p>
+        <p><strong>E-mail:</strong> contato@tllocacoes.com</p>
+    </section>
+
+    <section id="orcamento" class="section">
+        <h2>Solicitar Orçamento</h2>
+        <form class="form">
+            <input type="text" placeholder="Seu nome" required>
+            <input type="email" placeholder="Seu e-mail" required>
+            <input type="text" placeholder="Telefone/WhatsApp" required>
+            <textarea placeholder="Descreva o que precisa" required></textarea>
+            <button class="btn">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 TL Locações – Todos os direitos reservados</p>
+        <div class="social">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">WhatsApp</a>
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+:root {
+    --red: #e01010;
+    --black: #000;
+    --white: #fff;
+}
+
+header {
+    width: 100%; background: var(--black); padding: 15px 40px;
+    display: flex; justify-content: space-between; align-items: center;
+    color: var(--white); position: fixed; top: 0; z-index: 100;
+}
+
+.logo { color: var(--red); font-size: 22px; font-weight: bold; }
+
+nav a {
+    color: var(--white); margin: 0 15px; text-decoration: none; font-size: 16px;
+}
+
+.btn-menu { background: var(--red); padding: 8px 14px; border-radius: 4px; }
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1581093458791-9d1d37f6fd1b') center/cover no-repeat;
+    height: 90vh; display: flex; align-items: center; padding: 40px;
+    color: var(--white);
+}
+
+.hero h1 { font-size: 46px; margin-bottom: 20px; }
+
+.btn {
+    background: var(--red); color: var(--white);
+    padding: 12px 20px; border-radius: 4px; text-decoration: none; display: inline-block;
+}
+
+.section { padding: 90px 40px; text-align: center; }
+
+.bg-light { background: #f5f5f5; }
+
+h2 { font-size: 32px; margin-bottom: 20px; }
+
+.grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px; margin-top: 30px;
+}
+
+.card {
+    background: var(--white); padding: 20px; border-radius: 6px;
+    border-left: 5px solid var(--red); text-align: left;
+}
+
+.form {
+    max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 12px;
+}
+
+footer {
+    background: var(--black); color: var(--white);
+    padding: 30px; text-align: center;
+}
+
+footer a { color: var(--red); margin: 0 10px; }
+
+function toggleMenu() {
+    var menu = document.getElementById("menu");
+    menu.style.display = menu.style.display === "flex" ? "none" : "flex";
+}
+
